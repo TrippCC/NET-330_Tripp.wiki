@@ -1,4 +1,4 @@
-#### To Start in the CLI use:
+### To Start in the CLI use:
 enable 
 
 config terminal
