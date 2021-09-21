@@ -2,4 +2,4 @@
 
 [Lab 3-1](https://github.com/TrippCC/NET-330_Tripp/wiki/Lab-3-1)
 
-[Lab 4-1]()
+[Lab 4-1](https://github.com/TrippCC/NET-330_Tripp/wiki/Lab-4-1)
