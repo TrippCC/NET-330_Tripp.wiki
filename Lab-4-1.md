@@ -22,11 +22,11 @@ additionally you have to make sure that you enable it in the CLI otherwise it wo
 
 for the switches that are using the default vlan (serverPool in this case), in CLI:
 
-enable
+>enable
 
-config terminal
+#config terminal
 
-interface vlan vlan ID 
+(config)#interface vlan vlan ID 
 
 no shutdown
 
@@ -38,7 +38,7 @@ you have to go into each vlan interface and set the helper address:
 
 config terminal
 
-interface vlan 1
+(config)#interface vlan 1
 
-ip helper-address X.X.X.X 255.255.255.0 (netmask)
+(config-if)#ip helper-address X.X.X.X 255.255.255.0 (netmask)
 
