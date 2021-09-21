@@ -22,7 +22,7 @@ additionally you have to make sure that you enable it in the CLI otherwise it wo
 
 for the switches that are using the default vlan (serverPool in this case), in CLI:
 
->enable
+ >enable
 
 #config terminal
 
