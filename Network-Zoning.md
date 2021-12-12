@@ -83,3 +83,17 @@ Step 1
 * Extended: ip access-list extended name_of_list
    * Rules: 
      permit/deny protocol source_ip wc_mask dst_ip wc_mask (port)
+
+See Week 11 slides for examples on how to set them up on Packet Tracer
+
+# Access-List Gotchas
+
+1. Rules applied in order – top to bottom
+
+2. Hidden “Deny all” by default: 
+   * When access lists are applied to an interface, a default “deny all all” is applied at the bottom
+   * So, must apply a “permit any” at the end of your list if appropriate
+
+3. Regular ACLs cannot be reordered: Must delete and recreate if order is messed up
+
+4. Watch your INs/OUTs: Think of the packet flow. IN is entering the interface, OUT is leaving the interface
