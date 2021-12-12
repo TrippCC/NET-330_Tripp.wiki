@@ -30,7 +30,7 @@ IPv6 does not use DHCP!
 # EUI-64
 the host can set it own interface identifier using SLAAC, existing IPv4 address or Link local address.
 
-#ICMPv6
+# ICMPv6
 ICMP works much the same in IPv6 as it does in IPv4
 
 * ICMPv6 Types
